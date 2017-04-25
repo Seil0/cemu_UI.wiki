@@ -2,6 +2,8 @@
 
 ### google drive syncronisation
 
+## make a backup of your savegames before using the cloud sync the first time!
+
 #### fist setup
 to set up the cloud syncronisation, switch cloud sync button to on and allow cemu_UI to acces your cloud files to upload the savegames. cemu_UI uploads all your savegames to the cloud and checks from now on startup, whether a sync is needed.
 
