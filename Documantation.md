@@ -12,4 +12,4 @@ this will be reworked soon!
 unfortunately there is no coding style yet
 
 ## Version schema and naming
-cemu_UI is always named after a song from a random Nintendo Game
+cemu_UI is always named after a song from a random Nintendo Game. (next will be "Throwback Galaxy")
