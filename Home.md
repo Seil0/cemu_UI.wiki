@@ -15,7 +15,7 @@ Simply download the cemu_UI.jar from [releases](https://github.com/Seil0/cemu_UI
 To set up the cloud syncronisation, switch cloud sync button to on and allow cemu_UI to acces your cloud files to upload the savegames. cemu_UI uploads all your savegames to the cloud and checks from now on startup, whether a sync is needed or not.
 
 #### adding a new installation of cemu
-If you want to add a new installation of cemu to the cloud sync, download cemu_UI, start it and switch cloud sync button to on. cemu_UI will download all synced savgames from the cloud. **It's highly recommendet not to have any savgames in this (new) installation of cemu otherwise it's possible to lose the synced savegames.** 
+If you want to add a new installation of cemu to the cloud sync, download cemu_UI, start it and switch cloud sync button to on. cemu_UI will download all synced savgames from the cloud. Add all used updates and dlc to cemu before starting it the first time, otherwise your save games can be corrupted! **It's highly recommendet not to have any savgames in this (new) installation of cemu otherwise it's possible to lose the synced savegames.** 
 
 ## FAQ
 
