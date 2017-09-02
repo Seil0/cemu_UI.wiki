@@ -22,9 +22,10 @@ If you want to add a new installation of cemu to the cloud sync, download cemu_U
 * My game is not detected automaticaly   
   * You need to add it to the [games.db](https://github.com/Seil0/cemu_UI/blob/master/downloadContent/games.db) database or you add it to the [games.csv](https://github.com/Seil0/cemu_UI/blob/master/downloadContent/games.csv) table so everyone can use it.
 * How can I update the games.db?
-  * Delete the games.db file in "C:\Users\USERNAME\Documents\cemu_UI" it will be downloaded again at the next start of cemu_UI.
-*I've added a new cemu instance with save games to the cloud sync by mistake.
+  * Delete the games.db file in _C:\Users\USERNAME\Documents\cemu_UI_ (Windows) or _/home/USERNAME/cemu_UI_ (Linux) it will be downloaded again at the next start of cemu_UI.
+* I've added a new cemu instance with save games to the cloud sync by mistake.
   * Delet the cloud cemu_UI folder (cemu_savegames) to prevent the other installations from downloading these files and overwriting your "real" savegames.
-
+* cemu_UI is not starting or doesn't work correctly
+  * In _C:\Users\USERNAME\Documents\cemu_UI_ (Windows) or _/home/USERNAME/cemu_UI_ (Linux) is a log file calles _app.log_, pleas open a new issue and post the content of your log file. 
 * I have another question
   * make a new issue and let me know
