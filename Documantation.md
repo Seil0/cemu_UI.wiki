@@ -16,7 +16,7 @@ this will be reworked soon!
 * Apache commons logging: https://commons.apache.org/proper/commons-logging/
 * Apache commons codec: https://commons.apache.org/proper/commons-codec/
 * Apache Log4j 2: https://logging.apache.org/log4j/2.x/
-* Google Drive api libraries
+* Google Drive Api libraries
 * zip4j
 
 ## coding style
