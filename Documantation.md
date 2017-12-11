@@ -30,7 +30,7 @@ If you want to build a version that supports the cloud sync, you need to add a "
 https://github.com/Seil0/cemu_UI/blob/master/CONTRIBUTING.md#java-sytleguide
 
 ## Version schema and naming
-cemu_UI is always named after a song from a random Nintendo Game.
+cemu_UI is always named after a song from a random Nintendo Game,but mainly Super Mario Galaxy.
 * v0.1.x: "Throwback Galaxy"
 * current(v0.2.x):  "Puzzle Plank Galaxy"
-* v0.3.x:  ""
+* v0.3.x:  "Purple Comet"
