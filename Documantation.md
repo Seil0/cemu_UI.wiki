@@ -34,3 +34,4 @@ cemu_UI is always named after a song from a random Nintendo Game,but mainly Supe
 * v0.1.x: "Throwback Galaxy"
 * current(v0.2.x):  "Puzzle Plank Galaxy"
 * v0.3.x:  "Purple Comet"
+* v0.4.x:  "Fluffy Bluff Galaxy"
