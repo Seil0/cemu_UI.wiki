@@ -26,6 +26,8 @@ Since cemu_UI build 065 cemu_UI will always download the savegames from the clou
 * I've added a new cemu instance with save games to the cloud sync by mistake.
   * Delet the cloud cemu_UI folder (cemu_savegames) to prevent the other installations from downloading these files and overwriting your "real" savegames.
 * cemu_UI is not starting or doesn't work correctly
-  * In _C:\Users\USERNAME\Documents\cemu_UI_ (Windows) or _/home/USERNAME/cemu_UI_ (Linux) is a log file calles _app.log_, please open a new issue and post the content of your log file. 
+  * In _C:\Users\USERNAME\Documents\cemu_UI_ (Windows) or _/home/USERNAME/cemu_UI_ (Linux) is a log file calles _app.log_, please open a new issue and post the content of your log file.
+* The settings from my cemu installation are not applying to cemu if it's launched during cemu_UI.
+  * Just place the cemu_UI.jar inside your cemu folder and create a link from the jar to your old location .
 * I have another question
   * make a new issue and let me know
